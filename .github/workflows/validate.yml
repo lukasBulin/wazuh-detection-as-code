@@ -21,3 +21,12 @@ jobs:
           python-version: "3.13"
       - run: python -m unittest discover -s tests
       - run: python scripts/validate_rules.py
+
+  detection-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/test_detection.py

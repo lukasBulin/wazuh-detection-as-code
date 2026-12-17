@@ -1,0 +1,6 @@
+<!-- logtest reads stdin, not the Windows agent's EventChannel queue. -->
+<decoder name="windows_eventchannel">
+  <type>ossec</type>
+  <prematch>^{"win":</prematch>
+  <plugin_decoder>JSON_Decoder</plugin_decoder>
+</decoder>
