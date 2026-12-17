@@ -1,0 +1,7 @@
+<group name="sysmon_custom">
+  <rule id="100500" level="8">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.image">powershell.exe</field>
+    <description>Sysmon: Powershell was launched on the system</description>
+  </rule>
+</group>
